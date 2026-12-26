@@ -1,0 +1,101 @@
+@font-face {
+  font-family: 'Roboto';
+  src: url('Roboto-Regular.woff2') format('woff2'),
+       url('Roboto-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+p {
+  /*Priority - Class name selector > Element name selector*/
+  font-family: 'Roboto', Arial;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+
+  .video-title {
+    font-size: 18px;
+    font-weight: bold;
+    width: 280px;
+    line-height: 24px; /*
+      `line-height` is used to control the spacing between lines of text.
+      It can be set to a specific value (like `24px`) or to a unitless number
+      (like `1.5`) that multiplies the font size.
+      In this case, setting it to `24px` means that there will be 24 pixels
+      of space between the baselines of consecutive lines of text.
+    */
+    margin-bottom: 5px; /*CSS specificity vid title is specific so more priority*/
+  }
+
+  .vid-stats {
+    font-size: 14px;
+    color: #606060;
+    margin-bottom: 20px;
+  }
+
+  .vid-auth {
+    font-size: 14px;
+    color: #606060;
+    margin-bottom: 20px;
+  }
+
+  .vid-desc {
+    font-size: 14px;
+    color: #606060;
+    width: 300px;
+    line-height: 22px;
+    margin-bottom: 100px;
+  }
+
+  .Shop_butt {
+    font-size: 14px;
+    background-color: #E34140;
+    margin-bottom: 50px;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .shopspan {
+    margin-left: 5px;
+  }
+
+  .shopspan:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .Deal {
+    font-size: 28px;
+    color: black;
+    width: 340px;
+    margin-bottom: 14px;
+  }
+
+  .salespan {
+    font-size: 14px;
+    color: red;
+    font-style: italic;
+  }
+
+  .applesmall {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .learnmoreapp {
+    font-size: 10px;
+    color: #6C87C0;
+    text-align: center;
+  }
+
+  .learnmoreapp:hover {
+    cursor: pointer;
+    text-decoration: underline;
+  }
+
+  .Fived {
+    width: 230px;
+  }

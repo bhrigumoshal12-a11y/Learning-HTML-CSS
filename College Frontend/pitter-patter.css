@@ -1,0 +1,27 @@
+.About {
+  font-family:Roboto, Arial;
+  font-size:16px;
+  width:75%;
+  margin:auto;
+}
+
+.Text {
+  margin-bottom:18px;
+}
+
+.tick {
+  width:20px;
+  height:auto;
+  displaY:inline-block;
+}
+
+.tick-line {
+  display: flex; 
+  gap: 12px;
+} 
+/* <img> and <span are inline elements, meaning they will be treated like text and will be 
+misaligned i.e. image will be aligned to the baseline of the text. To fix this, we can use flexbox to align the image and text properly. */
+
+.Text2 {
+  margin-top:16px;
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube clone</title>
+    <style>
+      p {
+        font-family: Arial, sans-serif;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      .thumbnail-img {
+        width: 300px;
+        border-radius: 10px;
+        display: block;
+      }
+
+      .search_bar {
+        border-radius: 20px;
+        box-shadow: 0px 0px 3px black;
+        border: none;
+        padding: 8px;
+        font-size: 12px;
+        display: block;
+        margin-bottom: 20px;
+      }
+
+      .search_bar::placeholder {
+        font-size: 12px;
+      }
+
+      .vid-preview {
+        width: 300px;
+        display: inline-block;
+        margin-right: 15px;
+        margin-bottom: 20px;
+        vertical-align: top;
+      }
+      .profile-picture {
+        width: 37px;
+        height: 37px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .channel-picture {
+        display: inline-block;
+        width: 50px;
+        vertical-align: top;
+      }
+      .vid-info {
+        display: inline-block;
+        width: 200px;
+        vertical-align: top;
+      }
+      .vid-title {
+        margin-top: 0;
+        margin-bottom: 12px;
+        font-size: 14px;
+        font-weight: 500; /* Fixed: removed 'px' */
+        line-height: 20px;
+        height: 40px; /* Ensures alignment if titles vary */
+        overflow: hidden;
+      }
+      .thumbnail-row {
+        margin-bottom: 10px;
+      }
+      .auth, .stats {
+        font-size: 12px;
+        color: rgb(96, 96, 96);
+      }
+    </style>
+  </head>
+
+  <body>
+    <input class="search_bar" type="text" placeholder="Search.." />
+
+    <!-- Video 1 (Original MrBeast style) -->
+    <div class="vid-preview">
+      <div class="thumbnail-row">
+        <img class="thumbnail-img" src="https://picsum.photos/id/237/300/169"/>
+      </div>
+      <div class="channel-picture">
+        <img class="profile-picture" src="https://picsum.photos/id/64/50/50">
+      </div>  
+      <div class="vid-info">
+        <p class="vid-title">Anything You Can Fit In The Circle I’ll Pay For</p>
+        <p class="auth">MrBeast</p>
+        <p class="stats">141M views &middot; 1 year ago</p>
+      </div>  
+    </div>
+
+    <!-- Video 2 (Original CS Dojo style) -->
+    <div class="vid-preview">
+      <div class="thumbnail-row">
+        <img class="thumbnail-img" src="https://picsum.photos/id/1/300/169">
+      </div>
+      <div class="channel-picture">
+        <img class="profile-picture" src="https://picsum.photos/id/65/50/50">
+      </div>  
+      <div class="vid-info">
+        <p class="vid-title">Kadane's Algorithm to Maximum Sum Subarray Problem</p>
+        <p class="auth">CS Dojo</p>
+        <p class="stats">519K views &middot; 5 years ago</p>
+      </div>  
+    </div>
+
+    <!-- Video 3 (New) -->
+    <div class="vid-preview">
+      <div class="thumbnail-row">
+        <img class="thumbnail-img" src="https://picsum.photos/id/28/300/169"/>
+      </div>
+      <div class="channel-picture">
+        <img class="profile-picture" src="https://picsum.photos/id/66/50/50">
+      </div>  
+      <div class="vid-info">
+        <p class="vid-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+        <p class="auth">Random Channel 1</p>
+        <p class="stats">25K views &middot; 3 days ago</p>
+      </div>  
+    </div>
+
+    <!-- Video 4 (New) -->
+    <div class="vid-preview">
+      <div class="thumbnail-row">
+        <img class="thumbnail-img" src="https://picsum.photos/id/56/300/169"/>
+      </div>
+      <div class="channel-picture">
+        <img class="profile-picture" src="https://picsum.photos/id/67/50/50">
+      </div>  
+      <div class="vid-info">
+        <p class="vid-title">Sed do eiusmod tempor incididunt ut labore et dolore</p>
+        <p class="auth">Tech Reviews</p>
+        <p class="stats">890K views &middot; 2 weeks ago</p>
+      </div>  
+    </div>
+
+    <!-- Video 5 (New) -->
+    <div class="vid-preview">
+      <div class="thumbnail-row">
+        <img class="thumbnail-img" src="https://picsum.photos/id/119/300/169"/>
+      </div>
+      <div class="channel-picture">
+        <img class="profile-picture" src="https://picsum.photos/id/68/50/50">
+      </div>  
+      <div class="vid-info">
+        <p class="vid-title">Ut enim ad minim veniam quis nostrud exercitation</p>
+        <p class="auth">Daily Vlogs</p>
+        <p class="stats">1.2M views &middot; 5 months ago</p>
+      </div>  
+    </div>
+
+    <!-- Video 6 (New) -->
+    <div class="vid-preview">
+      <div class="thumbnail-row">
+        <img class="thumbnail-img" src="https://picsum.photos/id/180/300/169"/>
+      </div>
+      <div class="channel-picture">
+        <img class="profile-picture" src="https://picsum.photos/id/69/50/50">
+      </div>  
+      <div class="vid-info">
+        <p class="vid-title">Duis aute irure dolor in reprehenderit in voluptate</p>
+        <p class="auth">Cooking Master</p>
+        <p class="stats">45K views &middot; 1 day ago</p>
+      </div>  
+    </div>
+
+  </body>
+</html>   

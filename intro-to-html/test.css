@@ -1,0 +1,277 @@
+
+.model {
+  font-size: 25px;
+  margin:5px;
+  text-align:center;
+}
+.Order,.Touch_me {
+  font-size: 15px;
+  display:inline-block;
+}
+.Touch_me:hover {
+  text-decoration:underline;
+}
+
+.no,.yes {
+  display:inline-block;
+  margin-left:10px
+}
+
+.Name,.Email {
+  display:block;
+}
+.G-logo {
+  width:300px;
+  margin-left:550px;
+  margin-bottom:-90px;
+}
+.search {
+  border-radius:10px;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.2);
+  border:1px solid #dfe1e5; /*what does the # part do?*/
+  display:block;
+  margin-left:630px;
+}
+
+.email{
+  display:block;
+  margin-bottom:8px;
+  padding:5px 5px;
+}
+.fname {
+  margin-bottom:8px;
+  margin-right:7px;
+  width:90px;
+  padding:5px 5px;
+}
+.lname {
+  width:90px;
+  padding:5px 5px;
+}
+.signup {
+ height: 36px;
+ width: 105px;
+ border-radius: 3px;
+ background-color: rgb(57,117,234);
+ border:none;
+ text-align:center;
+ color:white;
+ font-size:18px;
+ cursor:pointer;
+display:block;
+}
+.signup:hover {
+  background-color: rgb(37,97,214);
+}
+.signup:active {
+  opacity: 0.5;
+}
+
+.heading {
+  background-color: rgb(32, 32, 33);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block; /* Ensures it shrinks to fit text */
+}
+
+.sub-heading {
+  background-color: rgb(32, 32, 33);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block; /* Ensures it shrinks to fit text */
+}
+
+.container {
+  margin-top:20px;
+  color:white;
+  background-color:rgb(32,32,33);
+  padding:20px;
+  margin-bottom:10px;
+  display:inline-block;
+}
+
+.name{
+  font-weight: 1000;
+}
+
+.meow-pics {
+  border-radius:50%;
+  width:60px;
+  height:60px;
+  display: inline-block;
+  vertical-align: top;
+  margin-top:25px
+}   
+.card-info {
+  display:inline-block;
+  vertical-align: top;
+  margin-left:10px;
+}
+
+.card-info-2 {
+vertical-align:top;
+}
+
+.Insta-follow {
+  color:white;
+  background-color:skyblue;
+  border:none;
+  border-radius:3px;
+  font-size:16px;
+  padding:0.8%;
+  display: inline-block;
+  margin-top:40px;
+  margin-left:100px;
+}
+.Insta-follow:hover {
+  opacity:0.8
+}
+
+.Insta-follow:active {
+  opacity:0.4
+}
+
+.Insta-follow-2 {
+  color:white;
+  background-color:skyblue;
+  border:none;
+  border-radius:3px;
+  font-size:16px;
+  padding:0.8%;
+}
+.Insta-follow-2:hover {
+  opacity:0.8
+}
+
+.Insta-follow-2:active {
+  opacity:0.4
+}
+
+.desc {
+  color:#898989;
+}
+.Insta-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  column-gap:20px;
+  row-gap:20px;
+}
+
+/* .f { - ts was my code 
+  display:grid;
+  grid-template-columns:50px 1fr;
+} */
+
+.f {
+  display:flex;
+  flex-direction:row;
+  /* add width and margin */
+}
+
+.thumbnail-row {
+  display:inline-block;
+  margin-right:10px;
+}
+
+.User-id {
+  color:grey;
+}
+
+.desc {
+  width:350px;
+  margin-top:10px;
+  color:black;
+}
+
+.vid{
+  margin-left:10px;
+  flex:1;
+}
+
+.vid-stats {
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  border: 1px solid rgb(200, 200, 200);
+  border-radius: 15px;
+  padding-right:5px;
+}
+
+.grey {
+  color:grey;
+  display:block;
+  margin-bottom: 3px;
+  font-size: 12px;  
+}
+
+.grey-bg {
+  background-color:#D3D3D3;
+  border-radius:5px;
+  margin-right:10px;
+  width:100px;
+  height:100px;
+}
+
+.User-name {
+  font-weight: bold;
+  margin-right:5px;
+}
+
+.inf {
+  width:1px;
+}
+
+.vid-info {
+  flex:1;
+}
+
+.rando-box {
+  position:fixed;
+  height:180px;
+  width:320px;
+  background-color:grey;
+  border-radius:3px;
+  bottom:5px;
+  right:5px;
+ 
+}
+
+
+
+
+
+/* COMMENT: Keep X button pinned to the top-right of the grey box (child of .rando-box). */
+.close-butt {
+  position:absolute;
+
+  color:white;
+  background-color:black;
+  border-radius:50%;
+  display:inline-block;
+  top:-5px;
+  right:-5px;
+  padding-left:8px;
+  padding-right:8px;
+  padding-top:5px;
+  padding-bottom:5px;
+}
+
+/* COMMENT: Keep timestamp pinned to the bottom-right of the grey box (child of .rando-box). */
+.vid-stamp {
+  position:absolute;
+
+  color:white;
+  background-color:black;
+  display:inline-block;
+  bottom:10px;
+  right:7px;
+  padding:3px;
+  font-family:Roboto, Ariel;
+  font-size:12px;
+  font-weight:500px;
+  border-radius:5px;
+}
+
+
